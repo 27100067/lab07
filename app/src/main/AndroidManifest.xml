@@ -21,6 +21,9 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+<!--        fix error: -->
+        <activity android:name=".ShowActivity" />
     </application>
+
 
 </manifest>
